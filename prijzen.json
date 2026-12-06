@@ -1,5 +1,5 @@
 {
-  "datum": "2026-12-05",
+  "datum": "2026-12-06",
   "bron": "Checkjebon (checkjebon.nl), prijzen van Albert Heijn",
   "producten": {
     "Ananas": {
@@ -4224,6 +4224,131 @@
             "eenheid": "g"
           },
           "prijsCent": 1449
+        }
+      ]
+    },
+    "Sukadelappen": {
+      "gramPerStuk": null,
+      "maten": [
+        {
+          "product": "wi187570",
+          "naam": "AH Sukadelap",
+          "inhoud": "ca. 700 g",
+          "verpakking": {
+            "hoeveelheid": 700,
+            "eenheid": "g"
+          },
+          "prijsCent": 1189
+        }
+      ]
+    },
+    "Achterham": {
+      "gramPerStuk": null,
+      "maten": [
+        {
+          "product": "wi543345",
+          "naam": "AH Achterham",
+          "inhoud": "150 g",
+          "verpakking": {
+            "hoeveelheid": 150,
+            "eenheid": "g"
+          },
+          "prijsCent": 199
+        },
+        {
+          "product": "wi560666",
+          "naam": "AH Achterham",
+          "inhoud": "75 g",
+          "verpakking": {
+            "hoeveelheid": 75,
+            "eenheid": "g"
+          },
+          "prijsCent": 159
+        }
+      ]
+    },
+    "Geraspte mozzarella": {
+      "gramPerStuk": null,
+      "maten": [
+        {
+          "product": "wi232017",
+          "naam": "AH Mozzarella geraspt",
+          "inhoud": "150 g",
+          "verpakking": {
+            "hoeveelheid": 150,
+            "eenheid": "g"
+          },
+          "prijsCent": 279
+        }
+      ]
+    },
+    "Harissa": {
+      "gramPerStuk": null,
+      "maten": [
+        {
+          "product": "wi450246",
+          "naam": "Souq Milde harissa",
+          "inhoud": "190 g",
+          "verpakking": {
+            "hoeveelheid": 190,
+            "eenheid": "g"
+          },
+          "prijsCent": 399
+        }
+      ]
+    },
+    "Kastanjechampignons": {
+      "gramPerStuk": null,
+      "maten": [
+        {
+          "product": "wi394814",
+          "naam": "AH Kastanjechampignons",
+          "inhoud": "400 g",
+          "verpakking": {
+            "hoeveelheid": 400,
+            "eenheid": "g"
+          },
+          "prijsCent": 249
+        },
+        {
+          "product": "wi41203",
+          "naam": "AH Kastanjechampignons",
+          "inhoud": "250 g",
+          "verpakking": {
+            "hoeveelheid": 250,
+            "eenheid": "g"
+          },
+          "prijsCent": 159
+        }
+      ]
+    },
+    "Bieslook": {
+      "gramPerStuk": null,
+      "maten": [
+        {
+          "product": "wi238965",
+          "naam": "AH Bieslook",
+          "inhoud": "25 g",
+          "verpakking": {
+            "hoeveelheid": 25,
+            "eenheid": "g"
+          },
+          "prijsCent": 119
+        }
+      ]
+    },
+    "Geroosterde paprika (pot)": {
+      "gramPerStuk": null,
+      "maten": [
+        {
+          "product": "wi189682",
+          "naam": "AH Gegrilde rode paprika",
+          "inhoud": "295 g",
+          "verpakking": {
+            "hoeveelheid": 295,
+            "eenheid": "g"
+          },
+          "prijsCent": 225
         }
       ]
     }
