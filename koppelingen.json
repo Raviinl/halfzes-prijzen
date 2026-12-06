@@ -1783,7 +1783,7 @@
       "verpakking": null
     },
     "Harissa": {
-      "product": "wi426521",
+      "product": "wi450246",
       "andereMaten": [],
       "gramPerStuk": null,
       "verpakking": null
@@ -1804,9 +1804,7 @@
     },
     "Geroosterde paprika (pot)": {
       "product": "wi189682",
-      "andereMaten": [
-        "wi168310"
-      ],
+      "andereMaten": [],
       "gramPerStuk": null,
       "verpakking": null
     }
