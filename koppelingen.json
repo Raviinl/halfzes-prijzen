@@ -1761,6 +1761,54 @@
         "gezien": "2026-11-22",
         "gaatVoor": true
       }
+    },
+    "Sukadelappen": {
+      "product": "wi187570",
+      "andereMaten": [],
+      "gramPerStuk": null,
+      "verpakking": null
+    },
+    "Achterham": {
+      "product": "wi543345",
+      "andereMaten": [
+        "wi560666"
+      ],
+      "gramPerStuk": null,
+      "verpakking": null
+    },
+    "Geraspte mozzarella": {
+      "product": "wi232017",
+      "andereMaten": [],
+      "gramPerStuk": null,
+      "verpakking": null
+    },
+    "Harissa": {
+      "product": "wi426521",
+      "andereMaten": [],
+      "gramPerStuk": null,
+      "verpakking": null
+    },
+    "Kastanjechampignons": {
+      "product": "wi394814",
+      "andereMaten": [
+        "wi41203"
+      ],
+      "gramPerStuk": null,
+      "verpakking": null
+    },
+    "Bieslook": {
+      "product": "wi238965",
+      "andereMaten": [],
+      "gramPerStuk": null,
+      "verpakking": null
+    },
+    "Geroosterde paprika (pot)": {
+      "product": "wi189682",
+      "andereMaten": [
+        "wi168310"
+      ],
+      "gramPerStuk": null,
+      "verpakking": null
     }
   }
 }
